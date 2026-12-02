@@ -1,0 +1,10 @@
+{
+  "slug": "beloved-ladies-beauty-salon",
+  "template": "salon",
+  "source": "/home/hatch/workspace/journey12-sitehawk/preview-sites/batch4-2/business.json",
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

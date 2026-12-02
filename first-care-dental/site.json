@@ -1,0 +1,10 @@
+{
+  "slug": "first-care-dental",
+  "template": "dental",
+  "source": "/home/hatch/workspace/journey12-sitehawk/preview-sites/firstcare/business.json",
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

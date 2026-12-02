@@ -1,0 +1,10 @@
+{
+  "slug": "noor-ladies-salon",
+  "template": "salon",
+  "source": "/home/hatch/workspace/journey12-sitehawk/preview-sites/noor/business.json",
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

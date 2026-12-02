@@ -1,0 +1,10 @@
+{
+  "slug": "handyman-dubai",
+  "template": "trades",
+  "source": "/home/hatch/workspace/journey12-sitehawk/preview-sites/batch4-6/business.json",
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

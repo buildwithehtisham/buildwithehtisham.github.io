@@ -1,0 +1,10 @@
+{
+  "slug": "kedar-dental-centre",
+  "template": "dental",
+  "source": "/home/hatch/workspace/journey12-sitehawk/preview-sites/kedar/business.json",
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

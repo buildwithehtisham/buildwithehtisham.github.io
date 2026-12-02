@@ -1,0 +1,16 @@
+{
+  "slug": "experts-ladies-salon",
+  "template": "salon",
+  "source": "/home/hatch/workspace/journey12-sitehawk/preview-sites/batch4-7/business.json",
+  "files": [
+    "_headers",
+    "assets/LICENSES.md",
+    "assets/mark.svg",
+    "assets/salon-details.webp",
+    "assets/salon-interior.webp",
+    "assets/salon-styling.webp",
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

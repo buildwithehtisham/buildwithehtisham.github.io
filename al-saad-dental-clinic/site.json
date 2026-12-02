@@ -1,0 +1,10 @@
+{
+  "slug": "al-saad-dental-clinic",
+  "template": "dental",
+  "source": "/home/hatch/workspace/journey12-sitehawk/preview-sites/batch4-4/business.json",
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}

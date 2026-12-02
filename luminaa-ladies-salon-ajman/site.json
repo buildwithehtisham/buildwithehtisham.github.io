@@ -1,0 +1,10 @@
+{
+  "slug": "luminaa-ladies-salon-ajman",
+  "template": "salon",
+  "source": "/home/hatch/workspace/journey12-sitehawk/preview-sites/batch4-3/business.json",
+  "files": [
+    "index.html",
+    "script.js",
+    "styles.css"
+  ]
+}
